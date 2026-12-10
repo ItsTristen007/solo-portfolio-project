@@ -1,9 +1,6 @@
 using UnityEngine;
 
-/// <summary>
-/// Put this on spikes, lava, saws, etc. Kills the player on touch.
-/// The object needs a Collider2D with "Is Trigger" ticked.
-/// </summary>
+
 [RequireComponent(typeof(Collider2D))]
 public class Hazard : MonoBehaviour
 {

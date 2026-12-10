@@ -1,16 +1,12 @@
 using TMPro;
 using UnityEngine;
 
-/// <summary>
-/// Keeps the score and shows it on a TextMeshPro UI text.
-/// Put ONE of these in the scene (e.g. on the text object itself).
-/// </summary>
 public class CollectibleCounter : MonoBehaviour
 {
     public TMP_Text label;
-    [Tooltip("Text shown before the number, e.g. 'Berries: '")]
+    [Tooltip("Text shown before the number")]
     public string prefix = "Collected: ";
-    [Tooltip("Show '3 / 10'. Set to 0 to just show the count.")]
+    [Tooltip("Set to 0 to just show the count.")]
     public int totalInLevel = 0;
 
     public static int Count { get; private set; }

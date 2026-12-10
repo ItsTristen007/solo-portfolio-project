@@ -1,14 +1,10 @@
 using TMPro;
 using UnityEngine;
 
-/// <summary>
-/// Shows a message while the player stands inside the zone.
-/// Needs a Collider2D with Is Trigger ticked and a TextMeshPro UI text to display on.
-/// </summary>
 [RequireComponent(typeof(Collider2D))]
 public class HintZone : MonoBehaviour
 {
-    [Tooltip("The UI text that shows the message (TextMeshPro - Text (UI)).")]
+    [Tooltip("The UI text that shows the message.")]
     public TMP_Text hintText;
     [TextArea(2, 5)]
     public string message = "Press C to jump";
@@ -54,7 +50,7 @@ public class HintZone : MonoBehaviour
     {
         if (hintText == null) return;
 
-        // only the most recently entered zone drives the text; others don't fight over it
+        // only the most recently entered zone drives the text
         if (active != null && active != this) return;
 
         Color c = hintText.color;

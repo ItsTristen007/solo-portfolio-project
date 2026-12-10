@@ -110,11 +110,8 @@ public class PlatformerCamera : MonoBehaviour
 
         transform.position = new Vector3(final.x + shake.x, final.y + shake.y, -10f);
     }
-
-    /// <summary>Call from other scripts, e.g. camera.Shake(0.3f) on death.</summary>
     public void Shake(float amount) => shakeAmount = Mathf.Max(shakeAmount, amount);
-
-    /// <summary>Jump straight to the player (use after teleporting).</summary>
+    
     public void Snap() => snapNext = true;
 
     Vector2 Clamp(Vector2 p)

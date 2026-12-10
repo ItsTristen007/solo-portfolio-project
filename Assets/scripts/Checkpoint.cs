@@ -1,15 +1,12 @@
 using UnityEngine;
 
-/// <summary>
-/// Touch it to set the respawn point. Needs a Collider2D with Is Trigger ticked.
-/// </summary>
 [RequireComponent(typeof(Collider2D))]
 public class Checkpoint : MonoBehaviour
 {
-    [Tooltip("Where the player respawns (feet position). Leave empty to use this object's position.")]
+    [Tooltip("Where the player respawns")]
     public Transform respawnPoint;
 
-    [Header("Optional visuals")]
+    [Header("visuals")]
     public SpriteRenderer spriteRenderer;
     public Color inactiveColor = Color.gray;
     public Color activeColor = Color.green;
